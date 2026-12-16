@@ -1,0 +1,26 @@
+{
+  "name": "stream-deck-tapo-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Contrôle local des prises Tapo pour Elgato Stream Deck",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "streamdeck validate com.nolanbox.tapo.sdPlugin",
+    "test": "node --test tests/*.test.js",
+    "pack": "npm run build && npm run validate && streamdeck pack com.nolanbox.tapo.sdPlugin --output dist --force"
+  },
+  "devDependencies": {
+    "@elgato/cli": "1.10.7",
+    "@elgato/streamdeck": "2.0.4",
+    "@napi-rs/keyring": "2.1.3",
+    "esbuild": "0.28.2",
+    "ws": "8.23.3"
+  },
+  "overrides": {
+    "zod": "4.6.7"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+com.nolanbox.tapo.sdPlugin/bin/
+com.nolanbox.tapo.sdPlugin/logs/
+.cache/
+*.log
+.env*
+.DS_Store
+
+dist/

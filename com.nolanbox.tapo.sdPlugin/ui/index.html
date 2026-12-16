@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src ws://127.0.0.1:*; img-src 'self'; form-action 'none'"
+    />
+    <title>Tapo local</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="inspector.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="../imgs/plugin.png" width="32" height="32" alt="" />
+        <div>
+          <h1>Tapo local</h1>
+          <p id="status" role="status">Connexion à Stream Deck…</p>
+        </div>
+      </header>
+      <form id="form" autocomplete="off">
+        <fieldset id="fields" disabled>
+          <div class="row">
+            <label for="ip">Adresse IP</label>
+            <input
+              id="ip"
+              type="text"
+              placeholder="192.168.1.42"
+              maxlength="15"
+              required
+              spellcheck="false"
+              aria-describedby="hint"
+            />
+          </div>
+          <div class="row">
+            <span id="mode-label">Au clic</span>
+            <div class="choices" role="radiogroup" aria-labelledby="mode-label">
+              <label><input type="radio" name="mode" value="toggle" checked /><span>Basculer</span></label>
+              <label><input type="radio" name="mode" value="on" /><span>Allumer</span></label>
+              <label><input type="radio" name="mode" value="off" /><span>Éteindre</span></label>
+            </div>
+          </div>
+          <section id="credentials">
+            <h2>Compte TP-Link</h2>
+            <div class="row">
+              <label for="user">E-mail</label>
+              <input
+                id="user"
+                type="email"
+                placeholder="Compte de l’appli Tapo"
+                required
+                maxlength="254"
+                autocomplete="off"
+                spellcheck="false"
+                autocapitalize="none"
+              />
+            </div>
+            <div class="row">
+              <label for="pass">Mot de passe</label>
+              <input
+                id="pass"
+                type="password"
+                placeholder="Mot de passe TP-Link"
+                required
+                autocomplete="off"
+                maxlength="256"
+              />
+            </div>
+            <label class="remember"
+              ><input id="remember" type="checkbox" checked /> Mémoriser dans le coffre du système</label
+            >
+            <p class="note" id="storage">Un seul compte pour toutes les touches.</p>
+          </section>
+          <section id="account" hidden>
+            <div class="line">
+              <strong id="account-label"></strong
+              ><button type="button" class="link" id="forget">Oublier</button>
+            </div>
+            <div id="confirm" hidden>
+              <p>Déconnecter toutes les touches Tapo de cet ordinateur et effacer le compte mémorisé ?</p>
+              <div class="line">
+                <button type="button" class="link" id="cancel">Annuler</button>
+                <button type="button" class="link danger" id="remove">Oui, déconnecter</button>
+              </div>
+            </div>
+          </section>
+          <button id="submit" type="submit">Tester et enregistrer</button>
+        </fieldset>
+      </form>
+      <p id="result" aria-live="polite" hidden></p>
+      <details>
+        <summary>Où trouver l’adresse IP ?</summary>
+        <p id="hint">
+          Dans Tapo, ouvrez la prise, puis la roue dentée et « Informations sur l’appareil ». Copiez l’adresse
+          IP. L’ordinateur et la prise doivent être sur le même réseau local.
+        </p>
+        <p>
+          Le test lit l’état de l’appareil sans le commuter. Utilisez le champ Titre de Stream Deck pour
+          nommer la touche.
+        </p>
+      </details>
+    </main>
+  </body>
+</html>

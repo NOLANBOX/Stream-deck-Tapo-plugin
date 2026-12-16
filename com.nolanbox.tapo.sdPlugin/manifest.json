@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.nolanbox.tapo",
+  "Name": "Tapo local",
+  "Version": "1.0.0.0",
+  "Author": "NOLANBOX",
+  "Description": "Pilotez vos prises Tapo sur votre réseau local et suivez leur état sur les touches du Stream Deck.",
+  "URL": "https://github.com/NOLANBOX/Stream-deck-Tapo-plugin",
+  "Icon": "imgs/plugin",
+  "Category": "Tapo local",
+  "CategoryIcon": "imgs/category",
+  "CodePath": "bin/plugin.js",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "6.6"
+  },
+  "Nodejs": {
+    "Version": "20"
+  },
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "12"
+    },
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Actions": [
+    {
+      "UUID": "com.nolanbox.tapo.power",
+      "Name": "Marche / Arrêt",
+      "Tooltip": "Allumer, éteindre ou inverser l’état d’une prise ou d’une ampoule Tapo.",
+      "Icon": "imgs/action",
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": false,
+      "PropertyInspectorPath": "ui/index.html",
+      "States": [
+        {
+          "Image": "imgs/setup",
+          "TitleAlignment": "bottom",
+          "FontSize": 11,
+          "FontStyle": "Bold",
+          "TitleColor": "#FFFFFF"
+        }
+      ]
+    }
+  ]
+}
