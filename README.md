@@ -5,14 +5,16 @@
 <p align="center">Allumez et éteignez vos prises Tapo depuis le Stream Deck.<br>Chaque touche affiche l’état de son appareil, même après un changement dans l’application Tapo.</p>
 
 <p align="center">
-  <strong><a href="https://github.com/NOLANBOX/Stream-deck-Tapo-plugin/releases/latest/download/com.nolanbox.tapo.streamDeckPlugin">Télécharger le plugin pour Windows et macOS</a></strong>
+  <strong><a href="https://raw.githubusercontent.com/NOLANBOX/Stream-deck-Tapo-plugin/main/dist/com.nolanbox.tapo.streamDeckPlugin">Télécharger le plugin pour Windows et macOS</a></strong>
   · <a href="https://github.com/NOLANBOX/Stream-deck-Tapo-plugin/releases">Versions</a>
 </p>
+
+Le fichier installable est dans [dist](dist/), avec son [empreinte SHA-256](dist/SHA256SUMS.txt).
 
 ## Installer la première prise
 
 1. Installez ou mettez à jour [Elgato Stream Deck](https://www.elgato.com/downloads) en version **6.6 ou ultérieure** sur Windows 10/11 ou macOS 12 ou ultérieur.
-2. Téléchargez le fichier **[com.nolanbox.tapo.streamDeckPlugin](https://github.com/NOLANBOX/Stream-deck-Tapo-plugin/releases/latest/download/com.nolanbox.tapo.streamDeckPlugin)**. Double-cliquez dessus et confirmez l’installation dans Stream Deck. Le plugin contient tout le nécessaire.
+2. Téléchargez le fichier **[com.nolanbox.tapo.streamDeckPlugin](https://raw.githubusercontent.com/NOLANBOX/Stream-deck-Tapo-plugin/main/dist/com.nolanbox.tapo.streamDeckPlugin)**. Double-cliquez dessus et confirmez l’installation dans Stream Deck. Le plugin contient tout le nécessaire.
 3. Dans l’application mobile **Tapo**, ouvrez la prise, puis la **roue dentée → Informations sur l’appareil**. Relevez son adresse IP. L’ordinateur et la prise doivent pouvoir communiquer sur le même réseau local.
 4. Dans Stream Deck, faites glisser **Tapo local → Marche / Arrêt** sur une touche. Renseignez l’adresse IP et choisissez **Basculer**, **Allumer** ou **Éteindre**. Utilisez le champ **Titre** de Stream Deck pour nommer la touche, par exemple *Bureau*.
 5. Saisissez l’e-mail et le mot de passe du compte TP-Link associé à la prise. Cliquez sur **Tester et enregistrer**. Le test lit l’état actuel sans changer l’alimentation.

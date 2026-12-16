@@ -1,0 +1,1 @@
+71038db08f6ec9fd196c164c41d3c80ecc3ea0154d88ef3107b2d368bf78a6da  com.nolanbox.tapo.streamDeckPlugin

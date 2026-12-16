@@ -5,5 +5,3 @@ com.nolanbox.tapo.sdPlugin/logs/
 *.log
 .env*
 .DS_Store
-
-dist/
